@@ -86,3 +86,7 @@ dotnet publish -c Release -o dist
 ## 사용한 NuGet 패키지
 
 - **없음 (0개)** — `.NET 10` 기본 WPF·WinForms(트레이 아이콘) 및 BCL API(`System.IO.Compression`, `System.Text.Json`, `Microsoft.Win32`)만 사용하므로 별도 패키지 복원 없이 바로 빌드됩니다.
+
+## 라이선스
+
+[MIT](LICENSE)
