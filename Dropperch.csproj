@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <!-- 시스템 트레이 아이콘(NotifyIcon) 용. WPF 와 이름이 겹치므로 암시적 using 은 제거한다. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Dropperch</AssemblyName>
+    <RootNamespace>Dropperch</RootNamespace>
+    <!-- 탐색기·작업표시줄에 보이는 exe 아이콘 -->
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>Dropperch</Product>
+    <!-- 게시(단일 exe): .NET 런타임까지 한 파일로 묶는다 -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 창 아이콘과 트레이 아이콘이 읽을 수 있게 리소스로도 포함 -->
+    <Resource Include="Assets\app.ico" />
+    <Resource Include="Assets\icon.png" />
+  </ItemGroup>
+
+</Project>
